@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngân hàng câu hỏi - Quản trị Website</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Ngân hàng câu hỏi - Quản trị Website</h1>
+
+      <div class="input-section">
+        <input
+          type="number"
+          id="questionNumber"
+          placeholder="Nhập số câu (1–40)"
+          min="1"
+          max="40"
+        />
+        <button id="showQuestion">Hiển thị câu hỏi</button>
+        <button id="randomQuestions">Ngẫu nhiên 3 câu hỏi</button>
+      </div>
+
+      <div id="questionDisplay"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
